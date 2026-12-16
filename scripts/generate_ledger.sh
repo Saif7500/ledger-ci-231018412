@@ -71,4 +71,3 @@ for category in $(printf '%s\n' "${!category_count[@]}" | sort); do
 
     echo "-$category: $count transactions (\$$approved approved, $issues issues) [$label]"
 done
-CARD_NUMBER=TEST_SECRET
